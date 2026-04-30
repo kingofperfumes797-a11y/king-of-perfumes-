@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملك العطور - King of Perfumes</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --black: #1a1a1a;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--white);
+            color: var(--black);
+        }
+        header {
+            background-color: var(--black);
+            color: var(--gold);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1541604976943-0ed44fe470ff?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .container { padding: 40px 20px; text-align: center; }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+        .product-card:hover { border-color: var(--gold); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .price { color: var(--gold); font-weight: bold; font-size: 1.2em; }
+        .btn {
+            background-color: var(--gold);
+            color: black;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        footer { background: var(--black); color: white; padding: 20px; text-align: center; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ملك العطور</h1>
+    <p>الفخامة التي تستحقها</p>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>اكتشف مجموعتنا الحصرية</h2>
+        <p>عطور فرنسية، شرقية، وخلطات خاصة</p>
+    </div>
+</section>
+
+<div class="container">
+    <h3>منتجاتنا المختارة</h3>
+    <div class="product-grid">
+        <div class="product-card">
+            <h4>عطر التوسكان</h4>
+            <p>مزيج من الفخامة والثبات</p>
+            <p class="price">متوفر بجميع الأحجام</p>
+            <a href="https://wa.me/967771796797" class="btn">اطلب عبر الواتساب</a>
+        </div>
+        <div class="product-card">
+            <h4>شي عود</h4>
+            <p>عبير شرقي أصيل</p>
+            <p class="price">أسعار تبدأ من 1000 ريال</p>
+            <a href="https://wa.me/967771796797" class="btn">اطلب عبر الواتساب</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>حضرموت - شبام - الحزم | جميع الحقوق محفوظة لملك العطور 2026</p>
+</footer>
+
+</body>
+  </html>
